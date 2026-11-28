@@ -1,4 +1,15 @@
 __pycache__/
+*.py[cod]
 .venv/
+.env
 *.kicad_prl
 *.lck
+*-backups/
+firmware/build/
+firmware/hex/
+simulation/case_*.npz
+simulation/stimulus*.txt
+simulation/transient_*.cir
+simulation/ngspice_console.txt
+simulation/run_summary.txt
+

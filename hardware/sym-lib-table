@@ -1,0 +1,1 @@
+(sym_lib_table (lib (name "ECG_Card") (type "KiCad") (uri "${KIPRJMOD}/ECG_Card.kicad_sym") (options "") (descr "Project-local symbols")))

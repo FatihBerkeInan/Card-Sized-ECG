@@ -1,0 +1,102 @@
+(footprint "ISP_Pogo_2x3"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "fe3ce647-e49d-4098-9a95-ba8199c47b2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "94d39a27-3673-4a93-8c18-bf5a5f2d4a40")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "950fe3db-a0ad-4c8a-a152-00f63f3fd4e3")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d5e570ac-e8b7-48ca-91f9-c76204636a0a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(pad "1" smd roundrect
+		(at 0 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(thermal_bridge_angle 45)
+		(uuid "66358b71-38b7-4965-958d-f4e0ea114791")
+	)
+	(pad "2" smd roundrect
+		(at 2.54 0)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(thermal_bridge_angle 45)
+		(uuid "2923f925-3236-4ab0-a06c-7b52902116cf")
+	)
+	(pad "3" smd roundrect
+		(at 0 2.54)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(thermal_bridge_angle 45)
+		(uuid "1c126502-b392-4261-b6dd-3d4c47eeace5")
+	)
+	(pad "4" smd roundrect
+		(at 2.54 2.54)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(thermal_bridge_angle 45)
+		(uuid "27eb8bdc-50fd-4c5e-a458-de62207ddfab")
+	)
+	(pad "5" smd roundrect
+		(at 0 5.08)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(thermal_bridge_angle 45)
+		(uuid "de5d4a10-8489-4f4d-95ca-594013ad9acf")
+	)
+	(pad "6" smd roundrect
+		(at 2.54 5.08)
+		(size 1.2 1.2)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.12)
+		(thermal_bridge_angle 45)
+		(uuid "be6fff75-c3a9-4ca2-90dd-c2f836be980c")
+	)
+	(embedded_fonts no)
+)

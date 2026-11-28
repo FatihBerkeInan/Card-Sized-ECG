@@ -1,0 +1,40 @@
+Two thumb ECG: ORIGINAL REDUCED ORDER MODEL - not vendor silicon model
+Vbat vcc 0 3.0
+R8 vcc refin 1Meg
+R9 refin 0 1Meg
+C3 refin 0 100n
+Eref vmid 0 refin 0 1
+Vsignal src cm DC 0 AC 1
+Vcm cm 0 1.5
+Voffset src left 0
+RskinL left el 100000.0
+RskinR cm er 100000.0
+R1 el lp 180k
+R2 lp inp 180k
+R3 er rp 180k
+R4 rp inn 180k
+R5 inp vmid 10Meg
+R6 inn vmid 10Meg
+CpinP inp 0 10p
+CpinN inn 0 10p
+Eia raw vmid inp inn 100
+Chp raw hp 3.3u
+Rhp hp vmid 100k
+Bia iaout 0 V=min(max(V(hp),0.1),V(vcc)-0.1)
+R10 iaout lpm 649k
+R11 lpm lpi 649k
+C6 lpm out 3.9n
+C7 lpi vmid 10n
+R12 out opn 301k
+R13 opn vmid 100k
+* Finite gain (110dB), dominant pole ~0.316Hz, GBW ~100kHz.
+Gop 0 opcore lpi opn 0.3162278
+Rop opcore 0 1Meg
+Cop opcore 0 503n
+Bout out 0 V=min(max(V(opcore),0.1),V(vcc)-0.1)
+R14 out adc 1k
+C8 adc 0 100n
+Radc adc 0 100Meg
+ .ac dec 120 0.01 10000
+.options reltol=0.0001
+.end

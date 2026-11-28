@@ -1,0 +1,15 @@
+{
+  "method": "10000 analytical Sallen-Key tolerance draws, not silicon Monte Carlo",
+  "resistors": "1%",
+  "filter_capacitors": "5%",
+  "f0_Hz_range": [
+    37.26091175375081,
+    41.56945850525142
+  ],
+  "Q_range": [
+    0.6257648735801349,
+    0.9565593595345376
+  ],
+  "all_denominator_coefficients_positive": true,
+  "limitations": "Does not include correlated tolerances, AFE internal variation, parasitics or RLD stability."
+}

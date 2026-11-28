@@ -1,0 +1,56 @@
+Reference,Value,Manufacturer part / selection,Footprint,Notes
+E1,THUMB CONTACT,,ECG_Card:Thumb_22x20,ENIG prototype contact; compare bonded stainless-steel plates. No solder paste.
+E2,THUMB CONTACT,,ECG_Card:Thumb_22x20,ENIG prototype contact; compare bonded stainless-steel plates. No solder paste.
+J1,CR2016 3V WIRED,,ECG_Card:Battery_Wire_Pads,"Renata CR2016 MFR cell, factory welded insulated wire leads. Do not solder cell. Insulated 20mm cell mounted within circle. Never recharge."
+SW1,PCM12SMTR,PCM12SMTR,Button_Switch_SMD:SW_SPDT_PCM12,ON connects pins 2-3. Never recharge primary cell.
+C20,10u,,Capacitor_SMD:C_0603_1608Metric,
+C21,100n,,Capacitor_SMD:C_0603_1608Metric,
+R20,100,,Resistor_SMD:R_0603_1608Metric,
+C22,10u,,Capacitor_SMD:C_0603_1608Metric,
+R21,10,,Resistor_SMD:R_0603_1608Metric,
+C23,1u,,Capacitor_SMD:C_0603_1608Metric,
+R1,180k,,Resistor_SMD:R_0805_2012Metric,"0.1% matched input paths, 360k total per hand; protection is not a certified patient isolation system."
+R2,180k,,Resistor_SMD:R_0805_2012Metric,"0.1% matched input paths, 360k total per hand; protection is not a certified patient isolation system."
+R3,180k,,Resistor_SMD:R_0805_2012Metric,"0.1% matched input paths, 360k total per hand; protection is not a certified patient isolation system."
+R4,180k,,Resistor_SMD:R_0805_2012Metric,"0.1% matched input paths, 360k total per hand; protection is not a certified patient isolation system."
+D1,BAV199,"BAV199,215",Package_TO_SOT_SMD:SOT-23,
+D2,BAV199,"BAV199,215",Package_TO_SOT_SMD:SOT-23,
+R5,10M,,Resistor_SMD:R_0603_1608Metric,
+R6,10M,,Resistor_SMD:R_0603_1608Metric,
+U1,AD8232ACPZ,AD8232ACPZ,Package_CSP:LFCSP-20-1EP_4x4mm_P0.5mm_EP2.1x2.1mm,"AC leads-off mode, fast restore enabled, two electrodes, RLD biases both inputs through 10M."
+C1,3.3u,,Capacitor_SMD:C_0805_2012Metric,Low leakage X7R or film; effective C must be checked. Nominal HP pole 0.482 Hz.
+R7,10M,,Resistor_SMD:R_0603_1608Metric,
+C2,1n,,Capacitor_SMD:C_0603_1608Metric,
+R8,1M,,Resistor_SMD:R_0603_1608Metric,
+R9,1M,,Resistor_SMD:R_0603_1608Metric,
+C3,100n,,Capacitor_SMD:C_0603_1608Metric,
+C4,100n,,Capacitor_SMD:C_0603_1608Metric,
+C5,1u,,Capacitor_SMD:C_0603_1608Metric,
+R10,649k,,Resistor_SMD:R_0603_1608Metric,
+R11,649k,,Resistor_SMD:R_0603_1608Metric,
+C6,3.9n,,Capacitor_SMD:C_0603_1608Metric,
+C7,10n,,Capacitor_SMD:C_0603_1608Metric,
+R12,301k,,Resistor_SMD:R_0603_1608Metric,
+R13,100k,,Resistor_SMD:R_0603_1608Metric,
+R14,1k,,Resistor_SMD:R_0603_1608Metric,
+C8,100n,,Capacitor_SMD:C_0603_1608Metric,
+U2,ATmega328P-AU,ATMEGA328P-AU,Package_QFP:TQFP-32_7x7mm_P0.8mm,
+Y1,ABM8-12.000MHZ-B2-T,ABM8-12.000MHZ-B2-T,Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm,"12 MHz, 18pF load, +/-20ppm initial tolerance. CKDIV8 gives 1.5MHz CPU."
+C28,27p,,Capacitor_SMD:C_0603_1608Metric,C0G. 27pF pair gives ~18pF with ~4.5pF stray. Verify crystal startup/load on bench.
+C29,27p,,Capacitor_SMD:C_0603_1608Metric,"C0G, crystal load capacitor."
+C24,100n,,Capacitor_SMD:C_0603_1608Metric,
+C25,100n,,Capacitor_SMD:C_0603_1608Metric,
+C26,100n,,Capacitor_SMD:C_0603_1608Metric,
+R22,10k,,Resistor_SMD:R_0603_1608Metric,
+R23,1k,,Resistor_SMD:R_0603_1608Metric,
+C27,100n,,Capacitor_SMD:C_0603_1608Metric,
+J2,ISP 3V ONLY,,ECG_Card:ISP_Pogo_2x3,Temporary pogo fixture. Never connect programmer while touching contacts. Do not inject 5V.
+R30,4.7k,,Resistor_SMD:R_0603_1608Metric,
+D3,GREEN LED,LTST-C190KGKT,LED_SMD:LED_0603_1608Metric,Cathode pad 1 to ground. ~0.2mA peak at 3V; 50ms detected-beat flash.
+TP1,+3V0,,ECG_Card:Testpad_1mm,Bench test only; remove all test leads before body contact.
+TP2,GND,,ECG_Card:Testpad_1mm,Bench test only; remove all test leads before body contact.
+TP3,IAOUT,,ECG_Card:Testpad_1mm,Bench test only; remove all test leads before body contact.
+TP4,AFE_OUT,,ECG_Card:Testpad_1mm,Bench test only; remove all test leads before body contact.
+TP5,VMID,,ECG_Card:Testpad_1mm,Bench test only; remove all test leads before body contact.
+TP6,ADC_ECG,,ECG_Card:Testpad_1mm,Bench test only; remove all test leads before body contact.
+TP7,+3VA,,ECG_Card:Testpad_1mm,Bench test only; remove all test leads before body contact.

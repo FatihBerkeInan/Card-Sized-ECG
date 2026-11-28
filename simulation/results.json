@@ -1,0 +1,169 @@
+{
+  "model": "Original reduced-order ngspice model, not ADI macro model",
+  "scope": "Actual input loading and low-pass passive network; equivalent AD8232 HP servo; finite gain op amp and rail limiting.",
+  "not_validated": [
+    "silicon fast restore",
+    "AC leads-off oscillator/comparator",
+    "RLD loop stability",
+    "ESD",
+    "real skin artifacts",
+    "battery discharge life"
+  ],
+  "gain_10Hz_V_per_V": 385.31755339227595,
+  "band_3dB_Hz": [
+    0.4916620262745683,
+    41.368204023885774
+  ],
+  "cases": [
+    {
+      "bpm": 45,
+      "amplitude_mV": 0.25,
+      "offset_V": 0,
+      "vbat_V": 3,
+      "skin_ohm": [
+        100000.0,
+        100000.0
+      ],
+      "inverted": false,
+      "truth": 15,
+      "detected": 15,
+      "matched": 15,
+      "measured_bpm": 45.04504504504502,
+      "output_range_V": [
+        1.4667598144992295,
+        1.5922778328973473
+      ],
+      "pass_": true
+    },
+    {
+      "bpm": 60,
+      "amplitude_mV": 1.0,
+      "offset_V": 0.3,
+      "vbat_V": 3,
+      "skin_ohm": [
+        100000.0,
+        100000.0
+      ],
+      "inverted": false,
+      "truth": 19,
+      "detected": 19,
+      "matched": 19,
+      "measured_bpm": 60.0,
+      "output_range_V": [
+        1.3627554993847548,
+        1.8653556772578925
+      ],
+      "pass_": true
+    },
+    {
+      "bpm": 90,
+      "amplitude_mV": 1.0,
+      "offset_V": -0.3,
+      "vbat_V": 3,
+      "skin_ohm": [
+        100000.0,
+        100000.0
+      ],
+      "inverted": false,
+      "truth": 29,
+      "detected": 29,
+      "matched": 29,
+      "measured_bpm": 89.82035928143722,
+      "output_range_V": [
+        1.348077745446033,
+        1.8486781790692042
+      ],
+      "pass_": true
+    },
+    {
+      "bpm": 120,
+      "amplitude_mV": 1.0,
+      "offset_V": 0,
+      "vbat_V": 2.7,
+      "skin_ohm": [
+        100000.0,
+        500000.0
+      ],
+      "inverted": false,
+      "truth": 38,
+      "detected": 38,
+      "matched": 38,
+      "measured_bpm": 120.0,
+      "output_range_V": [
+        1.1795834483122207,
+        1.6794761677664363
+      ],
+      "pass_": true
+    },
+    {
+      "bpm": 180,
+      "amplitude_mV": 1.0,
+      "offset_V": 0,
+      "vbat_V": 3,
+      "skin_ohm": [
+        100000.0,
+        100000.0
+      ],
+      "inverted": false,
+      "truth": 58,
+      "detected": 58,
+      "matched": 58,
+      "measured_bpm": 180.72289156626465,
+      "output_range_V": [
+        1.3203025388278986,
+        1.8529035563947303
+      ],
+      "pass_": true
+    },
+    {
+      "bpm": 75,
+      "amplitude_mV": 2.5,
+      "offset_V": 0,
+      "vbat_V": 3,
+      "skin_ohm": [
+        100000.0,
+        100000.0
+      ],
+      "inverted": false,
+      "truth": 24,
+      "detected": 24,
+      "matched": 24,
+      "measured_bpm": 74.99999999999993,
+      "output_range_V": [
+        1.1370217826334077,
+        2.3941731187410937
+      ],
+      "pass_": true
+    },
+    {
+      "bpm": 80,
+      "amplitude_mV": 1.0,
+      "offset_V": 0,
+      "vbat_V": 3,
+      "skin_ohm": [
+        100000.0,
+        100000.0
+      ],
+      "inverted": true,
+      "truth": 26,
+      "detected": 26,
+      "matched": 26,
+      "measured_bpm": 79.78723404255331,
+      "output_range_V": [
+        1.1422393088838292,
+        1.649097126138113
+      ],
+      "pass_": true
+    }
+  ],
+  "overrange_5mV": {
+    "minimum_V": 0.7281989510978191,
+    "maximum_V": 2.899983848636451,
+    "expected": "clipping: outside specified small-signal envelope; firmware inhibits on ADC rail proximity"
+  },
+  "no_heartbeat_20uV_60Hz": {
+    "false_triggers": 0,
+    "pass_": true
+  },
+  "all_in_envelope_tests_pass": true
+}

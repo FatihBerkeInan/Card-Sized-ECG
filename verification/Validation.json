@@ -1,0 +1,12 @@
+{
+  "simulation_in_envelope_pass": true,
+  "synthetic_beats_matched": 209,
+  "DRC_errors": 0,
+  "DRC_warnings": 0,
+  "unconnected_items": 0,
+  "schematic_parity_issues": 0,
+  "ERC_violations": 0,
+  "firmware_compiled": false,
+  "physical_hardware_tested": false,
+  "passive_and_pin_map_consistency": "passed"
+}
