@@ -201,6 +201,8 @@
 			(uuid "93f61b2c-497d-4a1f-9c2c-3584ec5f34f7")
 		)
 		(embedded_fonts no)
+	
+		(model "${KIPRJMOD}/3dmodels/CR2016_assembly.wrl" (offset (xyz -1 12 0)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")

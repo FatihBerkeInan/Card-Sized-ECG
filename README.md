@@ -9,9 +9,9 @@ Two thumb contacts · AD8232 signal conditioning · Arduino-compatible beat dete
 
 </div>
 
-<p align="center"><img src="docs/figures/board-3d.png" alt="KiCad 3D rendering of the unpopulated thumb ECG PCB with two exposed contact pads" width="850"></p>
+<p align="center"><img src="docs/figures/board-3d.png" alt="KiCad assembly rendering of the thumb ECG card with component models and a CR2016 coin cell" width="850"></p>
 
-*An actual KiCad rendering of the unpopulated PCB. Components and the coin cell are not shown.*
+*CAD assembly rendering with component models and a nominal CR2016 coin cell.*
 
 ## The idea
 
